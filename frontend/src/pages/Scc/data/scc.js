@@ -183,11 +183,6 @@ export const SCCs = [
       "movie nights",
     ],
     sccPhotos: [
-      "sccPictures/stStephen/picture1.jpg",
-      "sccPictures/stStephen/picture2.jpg",
-      "sccPictures/stStephen/picture3.jpg",
-      "sccPictures/stStephen/picture4.jpg",
-      "sccPictures/stStephen/picture5.jpg",
       "sccPictures/stStephen/picture6.jpg",
       "sccPictures/stStephen/picture7.jpg",
       "sccPictures/stStephen/picture8.jpg",
@@ -267,11 +262,12 @@ export const SCCs = [
       "sccPictures/stPaul/picture1.png",
       "sccPictures/stPaul/picture2.png",
       "sccPictures/stPaul/picture3.png",
-      "sccPictures/stPaul/picture4.png",
-      "sccPictures/stPaul/picture5.png",
-      "sccPictures/stPaul/picture6.png",
+      "sccPictures/stPaul/picture4.jpg",
+      "sccPictures/stPaul/picture5.jpg",
+      "sccPictures/stPaul/picture6.jpg",
       "sccPictures/stPaul/picture7.png",
-      "sccPictures/stPaul/picture8.png",
+      "sccPictures/stPaul/picture8.jpg",
+      "sccPictures/stPaul/picture9.jpg",
     ],
     aboutPatronSaint:
       "Saint Paul, originally named Saul, was born around 5 AD in Tarsus, a prominent city in modern-day Turkey. He came from a devout Jewish background, was a Roman citizen, and was highly educated in Jewish law under the renowned rabbi Gamaliel. As a Pharisee, he zealously upheld the Mosaic Law and initially persecuted early Christians, believing them to be a threat to Judaism.His life dramatically changed on the road to Damascus when he had a vision of Jesus. This experience left him temporarily blind, but after three days, he regained his sight and converted to Christianity. Taking the name Paul, he dedicated his life to spreading the gospel.",
@@ -310,7 +306,7 @@ export const sccCards = [
   {
     path: "st-stephen",
     name: "St. Stephen",
-    images: ["sccPictures/stStephen/picture3.jpg"],
+    images: ["sccPictures/stStephen/picture6.jpg"],
   },
   {
     path: "st-jude",
